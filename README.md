@@ -14,7 +14,7 @@
 
 ### 🧑‍💻 About Me
 
-My strongest experience is backend development with PHP and Laravel, including my work at Shab. More recently, I have built AI applications and workflow automation with n8n, LiteLLM and Open WebUI using coding-agent assistance. My MCP tooling and RAG prototypes are assisted implementations; I am continuing to strengthen my independent skills in these areas.
+My strongest experience is backend development with PHP and Laravel, including my work at Shab. More recently, I have built AI applications and workflow automation with n8n, LiteLLM and Open WebUI using coding-agent assistance. With coding-agent assistance I have built MCP tooling and a company knowledge RAG service (Qdrant hybrid search served through MCP); I am continuing to strengthen my independent skills in these areas.
 
 - 🎓 M.Sc. Computer Engineering — Urmia University · GPA: **17.04/20** · [mohamadreza.id.ir](https://links.mohamadreza.id.ir/site)
 - 💼 Currently working at **Shab** (Travel & Tourism Platform) · [Shab.ir](https://shab.ir)
@@ -53,6 +53,7 @@ My strongest experience is backend development with PHP and Laravel, including m
   <img src="https://img.shields.io/badge/LiteLLM-1F2937?style=flat-square" alt="LiteLLM"/>
   <img src="https://img.shields.io/badge/Open_WebUI-64748B?style=flat-square" alt="Open WebUI"/>
   <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square" alt="FastAPI"/>
+  <img src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square" alt="Qdrant"/>
   <img src="https://img.shields.io/badge/MCP-0EA5E9?style=flat-square" alt="MCP"/>
 </p>
 
@@ -96,8 +97,8 @@ My strongest experience is backend development with PHP and Laravel, including m
 > 🤖 **[Stock Price Prediction](https://github.com/mohamadreza-rezaei/time_series_prediction_flask_api)** — ML backend for stock market prediction (Thesis project)
 > `Flask · TensorFlow · LSTM`
 
-> 🔁 **[Looply](https://looply.one)** — Smart workflow automation platform for connecting services and running tasks automatically
-> `Workflow Automation · AI`
+> 🔁 **[Looply](https://looply.one)** — AI and automation products for organizations: enterprise AI platform, automated content, enterprise agents, enterprise RAG and private models
+> `Next.js · Supabase · AI`
 
 > ⚔️ **[AI Arsenal](https://aiarsenal.ir)** — Curated directory of AI tools, agents, frameworks, MCP servers, skills, and automation projects
 > `AI · MCP · Automation`
